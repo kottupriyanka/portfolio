@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+*{  
+    margin:0;  
+    padding:0;  
+    box-sizing:border-box;  
+    font-family:Arial, sans-serif;  
+}  
+
+header{  
+    background:#333;  
+    color:white;  
+    display:flex;  
+    justify-content:space-between;  
+    align-items:center;  
+    padding:15px 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}  
+
+.logo p{  
+    font-size:12px;  
+}  
+
+nav a{  
+    color:white;  
+    text-decoration:none;  
+    margin-left:20px;  
+    font-size:14px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #2f80ed;
+}
+
+.hero{  
+    background:#555;  
+    color:white;  
+    display:flex;  
+    justify-content:space-around;  
+    align-items:center;  
+    padding:50px;  
+}  
+
+.hero-text{  
+    width:50%;  
+}  
+
+.hero-text h1{  
+    font-size:40px;  
+    margin-bottom:20px;  
+}  
+
+.hero-text p{  
+    margin-bottom:20px;  
+    line-height:1.6;  
+}  
+
+.hero button{  
+    background:#2f80ed;  
+    color:white;  
+    border:none;  
+    padding:12px 25px;  
+    cursor:pointer;  
+}  
+
+.hero-image img{  
+    width:350px;  
+    border-radius:10px;  
+}  
+
+.about{  
+    display:flex;  
+    justify-content:space-around;  
+    align-items:center;  
+    padding:50px;  
+    background:white;  
+}  
+
+.about-image img{  
+    width:300px;  
+}  
+
+.about-text{  
+    width:50%;  
+}  
+
+.about-text h2{  
+    margin-bottom:20px;  
+    color:#222;  
+}  
+
+.about-text p{  
+    margin-bottom:20px;  
+    line-height:1.8;  
+}  
+
+.skills-section {
+    padding: 60px 50px;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.skills-section h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.skills-section p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.projects-section {
+    padding: 60px 50px;
+    background: white;
+    text-align: center;
+}
+
+.projects-section h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.projects-section p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.contact-section {
+    padding: 60px 50px;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.contact-section h2 {
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.contact-section p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.btn{  
+    background:#2f80ed;  
+    color:white;  
+    padding:12px 20px;  
+    text-decoration:none;  
+    display: inline-block;
+}  
+
+footer{  
+    background:#333;  
+    color:white;  
+    text-align:center;  
+    padding:15px;  
+}  
+</style>
+</head>  
+<body>  
+
+<header>  
+    <div class="logo">  
+        <h2>Online Portfolio</h2>  
+        <p>My Portfolio Website</p>  
+    </div>  
+    <nav>  
+        <a href="#home">HOME</a>  
+        <a href="#about">ABOUT</a>  
+        <a href="#skills">SKILLS</a>  
+        <a href="#projects">PROJECTS</a>  
+        <a href="#contact">CONTACT</a>  
+    </nav>
+</header>  
+
+<section class="hero" id="home">  
+    <div class="hero-text">  
+        <h1>priyanka.kottu</h1>  
+        <p>  
+            I am a CSE student passionate about Web Development,  
+            HTML, CSS, Python, SQL and Programming.  
+        </p>  
+        <button>Hire Me</button>  
+    </div>  
+    <div class="hero-image">  
+        <img src="Bavani.JPEG" alt="Profile">  
+    </div>
+</section>  
+
+<section class="about" id="about">  
+    <div class="about-image">  
+        <img src="Bavani.JPEG" alt="About">  
+    </div>  
+    <div class="about-text">  
+        <h2>ABOUT ME</h2>  
+        <p>  
+            I am a B.Tech Computer Science Engineering student at  
+            N.B.K.R. Institute of Science and Technology. I am interested  
+            in web development and software development and enjoy  
+            learning new technologies.  
+        </p>  
+        <a href="Ankitha.PDF" class="btn" download>DOWNLOAD RESUME</a>  
+    </div>
+</section>
+
+<section class="skills-section" id="skills">
+    <h2>SKILLS</h2>
+    <p>Proficient in HTML, CSS, Python, SQL, and core programming logic.</p>
+</section>
+
+<section class="projects-section" id="projects">
+    <h2>PROJECTS</h2>
+    <p>Showcase of web development and programming projects coming soon.</p>
+</section>
+
+<section class="contact-section" id="contact">
+    <h2>CONTACT</h2>
+    <p>Get in touch for collaborations or opportunities!</p>
+</section>
+
+<footer>  
+    <p>© 2026 priyanka.kottu | Portfolio</p>  
+</footer>  
+
+</body>  
+</html>
